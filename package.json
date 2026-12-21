@@ -1,0 +1,47 @@
+{
+  "name": "breather",
+  "productName": "Breather",
+  "version": "0.1.0",
+  "description": "Menu bar / tray break reminder with AI agent session and usage tracking.",
+  "main": "out/main/index.js",
+  "license": "MIT",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node --test --experimental-strip-types src/main/*.test.ts",
+    "icons": "python3 -I scripts/make-icons.py resources",
+    "dist:mac": "npm run build && electron-builder --mac",
+    "dist:win": "npm run build && electron-builder --win"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.0",
+    "vite": "^8.4.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nhat117/breather.git"
+  },
+  "homepage": "https://github.com/nhat117/breather",
+  "keywords": [
+    "break-reminder",
+    "pomodoro",
+    "eye-strain",
+    "menu-bar",
+    "tray",
+    "electron",
+    "claude-code",
+    "ai-agents"
+  ],
+  "author": "Nhat Bui"
+}

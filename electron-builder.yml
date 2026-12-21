@@ -1,0 +1,22 @@
+appId: dev.breather.app
+productName: Breather
+directories:
+  output: dist
+  buildResources: resources
+files:
+  - out/**
+  - package.json
+extraResources:
+  - from: resources
+    to: icons
+    filter: ["tray*.png"]
+mac:
+  target: [dmg]
+  category: public.app-category.productivity
+  extendInfo:
+    LSUIElement: true
+win:
+  target: [nsis]
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
