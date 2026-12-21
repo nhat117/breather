@@ -40,7 +40,7 @@ test('disconnect restores the original settings exactly', () => {
 
 test('bridge writes session state and never prints', () => {
   const here = dirname(fileURLToPath(import.meta.url))
-  const src = readFileSync(join(here, 'agents.ts'), 'utf8').match(/String\.raw`([\s\S]*?)`\n/)![1]
+  const src = readFileSync(join(here, 'agents.ts'), 'utf8').match(/String\.raw`([\s\S]*?)`\r?\n/)![1]
   const tmp = mkdtempSync(join(tmpdir(), 'breather-'))
   const bridge = join(tmp, 'bridge.cjs')
   writeFileSync(bridge, src)
